@@ -1,0 +1,19 @@
+# Python virtual environment (do not commit — see requirements.txt to recreate)
+urbantech_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Leftover empty scaffold folders
+data_output/
+test_results/
+
+# Internal reorg logs (safe to delete)
+_reorg_log_*.txt

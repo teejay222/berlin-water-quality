@@ -1,0 +1,6 @@
+City,Country,Year_Period,Calcium_mgL,Magnesium_mgL,Sodium_mgL,Nitrate_mgL_raw,Sulphate_mgL,pH_Value,Hardness_dH,cWQI,cWQI_Class,cWQI_Rank,cWQI_Percentile
+Berlin,Germany,2023Avg,77.08,11.83,26.69,15.68,14.99,7.97,12.89,28.4,Good,4.0,20.0
+Paris,France,2024 Annual Avg.,108.5,6.0,11.2,16.6,15.0,8.1,20.51,29.39,Good,5.0,0.0
+Rome,Italy,2023 Annual Avg.,87.2,17.1,10.3,5.8,14.9,7.4,16.11,19.75,Excellent,3.0,40.0
+Bern,Switzerland,2019-2023 Average,71.0,7.2,3.9,5.6,17.55,7.65,11.52,15.39,Excellent,2.0,60.0
+Stockholm,Sweden,2024 Annual Avg.,30.95,4.75,13.5,<1,45.5,8.4,5.44,11.88,Excellent,1.0,80.0

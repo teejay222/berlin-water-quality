@@ -1,0 +1,6 @@
+City,Country,Calcium (mg/L),Magnesium (mg/L),Sodium (mg/L),Nitrate (mg/L),Sulphate (mg/L),pH-Value,Hardness (?dH),Year/Period
+Berlin,Germany,77.08,11.83,26.69,15.68,14.99,7.97,12.89,2023Avg
+Paris,France,108.5,6,11.2,16.6,15,8.1,20.51,2024 Annual Avg.
+Rome,Italy,87.2,17.1,10.3,5.8,14.9,7.4,16.11,2023 Annual Avg.
+Bern,Switzerland,71,7.2,3.9,5.6,17.55,7.65,11.52,2019-2023 Average
+Stockholm,Sweden,30.95,4.75,13.5,<1,45.5,8.4,5.44,2024 Annual Avg.

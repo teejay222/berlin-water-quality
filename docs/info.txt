@@ -1,0 +1,173 @@
+Plz data from the bsb website. There is no data avaailble so have to extract it. 
+Plz updated list from deutsch post
+
+
+
+1. Core question your analysis must answer
+
+Your entire analysis should revolve around one sentence:
+
+“Which parts of Berlin have comparatively better drinking water quality, and which chemical properties explain the spatial differences?”
+
+Everything below supports this.
+
+2. Analysis Block A — “Which PLZs are best and worst?”
+Objective
+
+Identify top-performing and bottom-performing PLZs based on WQI.
+
+What to do
+
+Rank PLZs by:
+
+WQI score
+
+WQI percentile
+
+Extract:
+
+Top 10 PLZs
+
+Bottom 10 PLZs
+
+Output
+
+One ranking table
+
+One bar chart (Top vs Bottom)
+
+Why it matters
+
+This gives a clear, defensible conclusion:
+
+“These areas consistently show the best/worst water quality.”
+
+This is the most important result of the project.
+
+3. Analysis Block B — Spatial chemical dominance
+Objective
+
+Understand which chemical parameters drive spatial differences.
+
+What to analyze
+
+For each parameter (Calcium, Hardness, Nitrate, Sodium):
+
+Mean value per PLZ
+
+Spatial pattern:
+
+East vs West
+
+Central vs peripheral PLZs
+
+Concrete analyses
+
+Parameter-wise PLZ ranking
+
+Boxplots of each parameter
+
+Optional: Correlation with longitude (East–West gradient)
+
+Output
+
+One table: “Top 5 PLZs by parameter”
+
+3–4 boxplots
+
+Key insight example
+
+“Hardness and calcium show strong spatial gradients, while nitrate remains uniformly low.”
+
+This shows hydrochemical structure, not just numbers.
+
+4. Analysis Block C — What drives WQI?
+Objective
+
+Explain why some PLZs score higher.
+
+What to do
+
+Correlation matrix:
+
+WQI vs each parameter
+
+Identify:
+
+Strong drivers
+
+Weak or negligible contributors
+
+Output
+
+Correlation table
+
+One heatmap (optional)
+
+Conclusion you want
+
+“WQI variation is primarily driven by hardness and calcium rather than nitrate or sodium.”
+
+This justifies your index design after the fact, which is very strong academically.
+
+5. Analysis Block D — Regional comparison inside Berlin
+Objective
+
+Translate PLZ-level data into urban structure insight.
+
+How
+
+Group PLZs into:
+
+Inner city vs outer districts
+
+Or East vs West (rough split)
+
+Then compute:
+
+Mean WQI
+
+Mean hardness
+
+Mean calcium
+
+Output
+
+Small comparison table
+
+One grouped bar chart
+
+Why this matters
+
+This answers:
+
+“Is water quality socially or spatially uneven?”
+
+Even if the answer is “not strongly”, that is still a result.
+
+6. Analysis Block E — Berlin vs other European cities (final positioning)
+Objective
+
+Contextualize Berlin.
+
+What to show
+
+Berlin vs Paris / Rome / Bern / Stockholm:
+
+Hardness
+
+Calcium
+
+Nitrate
+
+Output
+
+One comparison table
+
+One radar chart or grouped bar chart
+
+Key conclusion
+
+“Berlin’s water is moderately mineralized compared to other European capitals, with higher variability at the intra-city level.”
+
+This is your external validation.
